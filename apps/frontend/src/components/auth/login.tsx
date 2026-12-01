@@ -157,6 +157,15 @@ export function Login() {
                     {t('forgot_password', 'Forgot password')}
                   </Link>
                 </p>
+                <p className="mt-4 text-xs text-white/70">
+                  <Link href="/terms" className="underline hover:font-bold">
+                    {t('terms_of_service', 'Terms of Service')}
+                  </Link>
+                  &nbsp;&middot;&nbsp;
+                  <Link href="/privacy" className="underline hover:font-bold">
+                    {t('privacy_policy', 'Privacy Policy')}
+                  </Link>
+                </p>
               </div>
             </div>
           </div>
