@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Postiz (private instance)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 6rem;
+    background: #0b0b0f;
+    color: #e6e6ea;
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; letter-spacing: -.02em; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .6rem; letter-spacing: -.01em; }
+  .meta { color: #9a9aa6; font-size: .9rem; margin: 0 0 2rem; }
+  p, li { color: #c9c9d2; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .3rem 0; }
+  a { color: #8b5cf6; }
+  nav { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #23232b; font-size: .9rem; }
+  strong { color: #e6e6ea; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: 2 December 2026</p>
+
+  <p>This page describes how personal data is handled by the private Postiz instance running at
+  <strong>postiz.wardleenders.com</strong>. Postiz is open-source social media scheduling software; this
+  deployment is self-hosted and operated privately. It is not the hosted service offered at postiz.com, and
+  the policies of Postiz / Gitroom do not apply to it.</p>
+
+  <h2>1. Who operates this instance</h2>
+  <p>This instance is operated by <strong>Ward Leenders</strong> as a private individual, on a server rented
+  from Contabo. Ward Leenders is the data controller. Contact:
+  <a href="mailto:wardleenders@gmail.com">wardleenders@gmail.com</a>.</p>
+
+  <h2>2. Who uses it</h2>
+  <p>This instance has no public sign-up and no customers. It is used only by its operator to schedule and
+  publish content to social media accounts that the operator owns or administers. No third-party users hold
+  accounts on it.</p>
+
+  <h2>3. What data is stored</h2>
+  <ul>
+    <li><strong>Account data</strong> — the operator's own login email and a hashed password.</li>
+    <li><strong>Connected channel data</strong> — for each social media account connected, the OAuth access
+    and refresh tokens, the granted scopes, the account identifier and display name, the avatar, and
+    basic profile and engagement figures returned by the platform (for example follower and like counts).</li>
+    <li><strong>Content</strong> — the posts, captions, images and videos uploaded in order to be published,
+    together with their scheduled times and publication status.</li>
+    <li><strong>Technical logs</strong> — ordinary server and application logs, including IP addresses and
+    error traces, generated while the application runs.</li>
+  </ul>
+
+  <h2>4. Why it is stored</h2>
+  <p>Solely to make the software work: to keep the operator signed in, to hold scheduled posts until their
+  publication time, to publish them to the connected accounts, and to display the statistics those platforms
+  return. There is no advertising, no profiling and no analysis of the data for any other purpose.</p>
+
+  <h2>5. TikTok data specifically</h2>
+  <p>When a TikTok account is connected, this instance receives and stores an access token and refresh token
+  for that account, together with the scopes granted on the TikTok consent screen. Those scopes are used as
+  follows:</p>
+  <ul>
+    <li><code>user.info.basic</code> and <code>user.info.profile</code> — to show which account is connected
+    (open id, display name, username, avatar, profile link).</li>
+    <li><code>user.info.stats</code> — to display follower, following, like and video counts.</li>
+    <li><code>video.list</code> — to list the account's own public videos and their view, like, comment and
+    share counts.</li>
+    <li><code>video.publish</code> and <code>video.upload</code> — to publish a scheduled video to the
+    account, or upload it as a draft. Before publishing, the creator info endpoint is queried so that the
+    account's own privacy and interaction settings are respected.</li>
+  </ul>
+  <p>TikTok data is not shared with anyone, is not combined with data from other sources, and is not used for
+  any purpose beyond the features described above.</p>
+
+  <h2>6. Where the data lives</h2>
+  <p>All data is stored on a single virtual private server rented from Contabo GmbH, located in Germany, in a
+  PostgreSQL database and on that server's own disk. No analytics services, advertising networks or
+  third-party trackers are embedded in this instance.</p>
+  <p>Data leaves the server only when it is sent to a social media platform that has been deliberately
+  connected — because publishing a post to that platform is the point of the software. Email, if configured,
+  is delivered through a transactional email provider.</p>
+
+  <h2>7. How long it is kept</h2>
+  <p>Posts and media remain until they are deleted in the application. Tokens for a channel are kept while
+  that channel is connected and are removed when it is disconnected. Server logs rotate in the normal way.</p>
+
+  <h2>8. Revoking access</h2>
+  <p>A connected account can be disconnected from within the application at any time, which removes its stored
+  tokens. Access can also be revoked from the platform's own side — for TikTok, under Settings and privacy →
+  Security and permissions → Manage app permissions.</p>
+
+  <h2>9. Security</h2>
+  <p>The site is served over HTTPS only. Passwords are stored as salted hashes. The server is kept up to date
+  and access to it is restricted to the operator. No system is perfectly secure, and no guarantee of absolute
+  security is given.</p>
+
+  <h2>10. Your rights</h2>
+  <p>Because this instance holds no accounts other than the operator's own, there are normally no other data
+  subjects. If you nevertheless believe personal data concerning you is held here, write to
+  <a href="mailto:wardleenders@gmail.com">wardleenders@gmail.com</a> to request access, correction or
+  erasure. You also have the right to lodge a complaint with a supervisory authority.</p>
+
+  <h2>11. Changes</h2>
+  <p>If this policy changes, the date at the top of this page is updated.</p>
+
+  <nav><a href="/terms">Terms of Service</a> · <a href="/">Postiz</a></nav>
+</main>
+</body>
+</html>
